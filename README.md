@@ -22,6 +22,7 @@ Models are generic (standard roulette wheels, a 5×5 Mines board, a 1%-edge cras
 | [`win-300-a-day-365-days`](./win-300-a-day-365-days) | I Tested the 'Win $300 a Day' Strategy for 365 Days (10,000 Players) | [Read](https://boosterhand.com/lab/win-300-a-day-strategy-simulation-365-days-10000-players/) |
 | [`slot-virtual-reel-strip`](./slot-virtual-reel-strip) | How Slot Machines Work: The Hidden Reel Strip (5 Billion Spins Tested) | [Read](https://boosterhand.com/lab/how-slot-machines-work-virtual-reel-strip-hot-cold-myth-simulation/) |
 | [`rtp-96-percent-explained`](./rtp-96-percent-explained) | RTP Explained: What 96% RTP Really Means for Your $100 | [Read](https://boosterhand.com/lab/rtp-explained-96-percent-simulation/) |
+| [`dice-98-percent-win-chance`](./dice-98-percent-win-chance) | I Tested the 98% Win Chance Dice Strategy on 10,000 Players | [Read](https://boosterhand.com/lab/98-percent-win-chance-dice-strategy-simulation-10000-players/) |
 
 ## Interactive calculators
 
@@ -33,6 +34,11 @@ Exact-math calculators built on the same formulas, free to use and to embed on y
 - [Bankroll calculator](https://boosterhand.com/tools/bankroll-calculator/)
 - [Bonus wagering calculator](https://boosterhand.com/tools/wagering-calculator/)
 - [Embed code for all widgets](https://boosterhand.com/widgets/)
+
+## Reference tables (exact math)
+
+- [Mines multiplier chart](https://boosterhand.com/guides/mines-multiplier-chart/): payout and odds for 1–24 mines after every click (5×5, 99% RTP)
+- [Plinko odds chart](https://boosterhand.com/guides/plinko-odds-chart/): chance of every slot for 8, 12 and 16 rows
 
 ## Run
 
